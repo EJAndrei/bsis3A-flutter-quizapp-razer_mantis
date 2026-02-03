@@ -1,3 +1,9 @@
+#Group Name: Razer Mantis
+Group Members:
+Kemuel Dave Alcebor - Test And Documents
+Jan Nicolai Bobis - UI/UX Developer
+EJ Andrei Villamer - Logic
+
 # BSIS 3A – Flutter Quiz Starter Application
 
 A Flutter-based quiz starter application developed as part of the **BSIS 3rd Year Mobile Application Development coursework**.  
